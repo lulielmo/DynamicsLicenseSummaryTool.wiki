@@ -1,0 +1,1 @@
+Your Dynamics environment contains a large number of roles however thare is probably only a select few of them that are assigned to end users and that affect the needed number of licenses.
