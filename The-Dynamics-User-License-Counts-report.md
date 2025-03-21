@@ -1,4 +1,3 @@
-## The Dynamics User License Counts Report
 Information about the **User License Counts report** can be found on the official Microsoft page: 
 [Stay compliant with user licensing requirements: User license counts report](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/sysadmin/stay-compliant-user-license-requirement#user-license-counts-report).
 
