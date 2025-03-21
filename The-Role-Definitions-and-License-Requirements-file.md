@@ -7,6 +7,8 @@ To determine which roles are assigned to users, generate a [**User Licensing Cou
 Only roles that have a **value in the License field** (top left) need to be included in the file. In this example, the relevant roles are **Finance** and **SCM**.
 ![image](https://github.com/user-attachments/assets/19995e44-6048-4e30-b63e-b833981669cd)
 
+_(image credit: Microsoft)_
+
 ## Preparing the License File
 For each role that requires a license:
 
