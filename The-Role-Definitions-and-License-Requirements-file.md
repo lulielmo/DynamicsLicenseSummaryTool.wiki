@@ -1,4 +1,3 @@
-## The Role Definitions and License Requirements file
 ### Identifying Required Roles and Licenses
 Your **Dynamics environment** contains a large number of roles, but only a select few are assigned to end users and impact the required number of licenses.
 
